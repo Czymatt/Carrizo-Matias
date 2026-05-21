@@ -1,4 +1,5 @@
 
+/*
 package clase4;
 import java.util.Scanner;
 
@@ -116,7 +117,7 @@ public class CondiconalesYBucles {
        }
         */
     
-        String contraseña;
+        /*String contraseña;
 
         do {
             System.out.println("Ingrese la contrasenia:");
@@ -124,6 +125,74 @@ public class CondiconalesYBucles {
         } while (!contraseña.equals("1234"));
 
         System.out.println("Bienvenido");
+       */
+        
+        /*int num;
+
+        do {
+            System.out.println("Ingrese un número mayor a 0:");
+            num = Pene.nextInt();
+        } while (num <= 0);
+
+        System.out.println("Número válido");
+    */
+        
+       /* int opcion;
+        do {
+            System.out.println("\n1- Saludar");
+            System.out.println("2- Mostrar fecha");
+            System.out.println("3- Salir");
+            opcion = Pene.nextInt();
+
+            switch (opcion) {
+                case 1:
+                    System.out.println("Hola crack 😎");
+                    break;
+                case 2:
+                    System.out.println("Fecha: " + LocalDate.now());
+                    break;
+                case 3:
+                    System.out.println("Chau");
+                    break;
+                default:
+                    System.out.println("Opción inválida");
+            }
+
+        } while (opcion != 3);*/
+       
+       /*int num;
+
+        System.out.println("Ingrese un número:");
+        num = Pene.nextInt();
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(num + " x " + i + " = " + (num * i));
+        }
+*/
+       /*int suma = 0;
+
+        for (int i = 1; i <= 100; i++) {
+            suma = suma + i;
+        }
+
+        System.out.println("La suma es: " + suma);
+*/
+       /*int secreto = (int)(Math.random() * 10) + 1;
+        int num;
+
+        do {
+            System.out.println("Adiviná el número (1-10):");
+            num = sc.nextInt();
+
+            if (num != secreto) {
+                System.out.println("Fallaste , intentá de nuevo");
+            }
+
+        } while (num != secreto);
+
+        System.out.println("¡Correcto! ");
+
     
     }      
 }
+*/
